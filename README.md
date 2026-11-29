@@ -46,6 +46,7 @@ tsconfig.json
 
 ```bash
 npm install
+npm test
 npm run dev
 npm start
 npm run build
